@@ -1,0 +1,11 @@
+.git
+__pycache__/
+*.pyc
+.env
+.env.*
+token.txt
+oauth.json
+oauth_tokens.json
+dashboard_password.txt
+giveaways.json
+announcements.json

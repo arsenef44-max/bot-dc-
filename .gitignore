@@ -1,0 +1,8 @@
+.env
+.env.*
+token.txt
+oauth.json
+oauth_tokens.json
+dashboard_password.txt
+__pycache__/
+*.py[cod]
